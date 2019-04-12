@@ -33,7 +33,7 @@ parser = BerryParser()
 parser.convert("1|On|Now") # Turn on device 1 right now
 parser.convert("2|Off|1555086833") # Turn off device 2 at timestamp 1555086833
 
-print(parser.convert("1|Off|1555086833")) # { deviceId : 1, instruction: Instruction.Off, timestamp: 1555086833 }
+print(parser.convert("1|80|1555086833")) # { deviceId : 1, dimmerValue: 80, timestamp: 1555086833 }
 
 ```
 
