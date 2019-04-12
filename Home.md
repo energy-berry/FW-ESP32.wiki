@@ -38,3 +38,4 @@ print(parser.convert("1|Off|1555086833")) # { deviceId : 1, instruction: Instru
 ```
 
 ### Energy meter (Using Hall Effect)
+##### Aquí se la va a rifar Granja con el example :P
